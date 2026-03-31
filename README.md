@@ -1,4 +1,4 @@
-## Hi , I'm Chen Zen
+## Hi , I'm ChenZen !
 <!--
 **chenzen-lk/chenzen-lk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
